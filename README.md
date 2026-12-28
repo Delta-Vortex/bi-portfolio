@@ -36,6 +36,20 @@ This portfolio is under development. New projects are added as they are complete
 | Deliverables | Five-page Power BI report, data model, DAX measures, Power Query transformations, SQL analysis, 65 automated checks and documentation |
 | Tools | Power BI, Power Query, DAX, SQL, DuckDB, Python |
 
+### BI-003: Financial Performance Intelligence
+
+**Repository:** [financial-performance-intelligence](https://github.com/Delta-Vortex/financial-performance-intelligence)
+
+| | |
+|---|---|
+| Objective | Explain why financial results differ from budget, which units underperform and what management should do first |
+| Data | Microsoft AdventureWorksDW2022, a sample finance warehouse with 39,409 finance postings (MIT License) |
+| Results | Operating profit 21.2% below budget in estimated USD, with 45,336 of 45,336 Power BI figures and 91 of 91 Excel figures matching SQL |
+| Key finding | Revenue missed budget in all 12 months, and lower gross profit explains 88% of the profit shortfall |
+| Limitation | The source has no currency information, so the exchange rates are inferred and documented |
+| Deliverables | Six-page Power BI report, Excel workbook with live formulas, PivotTables and scenarios, T-SQL views, 46 automated tests and documentation |
+| Tools | SQL Server, T-SQL, Power BI, DAX, Power Query, Excel, Python |
+
 ## Planned areas
 
 | Area | Planned content |
