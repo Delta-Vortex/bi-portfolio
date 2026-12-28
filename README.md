@@ -23,6 +23,19 @@ This portfolio is under development. New projects are added as they are complete
 | Deliverables | Five-page Power BI report, star schema, DAX measures, Power Query transformations, SQL validation and documentation |
 | Tools | Power BI, Power Query, DAX, SQL, DuckDB, Python |
 
+### BI-002: Marketplace Operations Intelligence
+
+**Repository:** [marketplace-operations-intelligence](https://github.com/Delta-Vortex/marketplace-operations-intelligence)
+
+| | |
+|---|---|
+| Objective | Show where marketplace deliveries run late, how delays relate to reviews, and what operations should investigate first |
+| Data | Olist Brazilian E-Commerce, 99,441 orders in related tables (CC BY-NC-SA 4.0) |
+| Results | 6.8% of measured deliveries were late, with 25,603 of 25,603 Power BI figures matching an independent SQL calculation |
+| Key finding | Delivery got faster but less reliable: the January to July late rate rose from 3.63% in 2017 to 7.94% in 2018 |
+| Deliverables | Five-page Power BI report, data model, DAX measures, Power Query transformations, SQL analysis, 65 automated checks and documentation |
+| Tools | Power BI, Power Query, DAX, SQL, DuckDB, Python |
+
 ## Planned areas
 
 | Area | Planned content |
