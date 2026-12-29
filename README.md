@@ -50,6 +50,20 @@ This portfolio is under development. New projects are added as they are complete
 | Deliverables | Six-page Power BI report, Excel workbook with live formulas, PivotTables and scenarios, T-SQL views, 46 automated tests and documentation |
 | Tools | SQL Server, T-SQL, Power BI, DAX, Power Query, Excel, Python |
 
+### BI-004: Subscription Retention Intelligence
+
+**Repository:** [subscription-retention-intelligence](https://github.com/Delta-Vortex/subscription-retention-intelligence)
+
+| | |
+|---|---|
+| Objective | Show when subscribers leave, which segments churn most and where retention work should start |
+| Data | Synthetic data, 60,000 invented customers. Built for the KKBox churn data on Kaggle, whose results are not published because the competition rules do not clearly allow it |
+| Results | 7,643 of 7,643 Power BI figures match PostgreSQL, and 507,471 of 507,471 customer expiries match an independent Python calculation |
+| Key finding | In the synthetic data, 65% of churned subscribers never cancelled, and 42% of those who did cancel subscribed again within 30 days, so cancellations are a poor measure of churn |
+| Limitation | Differences between groups are associations, and outcomes after February 2017 are not yet known |
+| Deliverables | Six-page Power BI report, SQL subscription histories, cohort analysis, retention curves, statistical comparison, 58 automated tests and documentation |
+| Tools | PostgreSQL, SQL, Power BI, DAX, Power Query, Python |
+
 ## Planned areas
 
 | Area | Planned content |
