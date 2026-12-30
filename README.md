@@ -1,18 +1,34 @@
 # BI Portfolio
 
-![Status](https://img.shields.io/badge/Status-Under_development-lightgrey?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-5B6770?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
 
-Business intelligence and reporting analytics projects.
+Business intelligence projects that take raw data to a finished management report: SQL pipelines, data models, DAX measures and interactive Power BI reports. In each project the reported figures are checked against an independent calculation, and the findings lead to recommendations with documented limitations.
 
-This portfolio is under development. New projects are added as they are completed. The projects are portfolio simulations built on public data, not commercial work.
+These are portfolio simulations, not commercial work. The business requests are simulated, and the data is public, sample or synthetic.
 
-**Contents:** [Projects](#projects) · [Planned areas](#planned-areas)
+**Contents:** [Projects](#projects) · [Tools](#tools-and-technologies) · [Competencies](#competencies) · [Method](#reporting-method)
 
 ## Projects
+
+| Project | Business question | Main result |
+|---|---|---|
+| [Retail Sales](#bi-001-retail-sales-intelligence) | Where does revenue come from? | The largest international market depends on one customer for 98% of its revenue |
+| [Marketplace Operations](#bi-002-marketplace-operations-intelligence) | Why do deliveries run late? | Delivery got faster but less reliable: the late rate more than doubled in a year |
+| [Financial Performance](#bi-003-financial-performance-intelligence) | Why do results differ from budget? | Lower gross profit explains 88% of the profit shortfall |
+| [Subscription Retention](#bi-004-subscription-retention-intelligence) | When and why do subscribers leave? | Cancellations are a poor measure of churn (synthetic data) |
+| [Digital Commerce](#bi-005-digital-commerce-intelligence) | Why do visitors not become customers? | 64.4% of sessions at the cart stage of the ordered funnel do not reach checkout |
 
 ### BI-001: Retail Sales Intelligence
 
 **Repository:** [retail-sales-intelligence](https://github.com/Delta-Vortex/retail-sales-intelligence)
+
+[![Sales overview page](https://raw.githubusercontent.com/Delta-Vortex/retail-sales-intelligence/main/docs/images/01_sales_overview.png)](https://github.com/Delta-Vortex/retail-sales-intelligence)
 
 | | |
 |---|---|
@@ -27,6 +43,8 @@ This portfolio is under development. New projects are added as they are complete
 
 **Repository:** [marketplace-operations-intelligence](https://github.com/Delta-Vortex/marketplace-operations-intelligence)
 
+[![Executive overview page](https://raw.githubusercontent.com/Delta-Vortex/marketplace-operations-intelligence/main/docs/images/01_executive_overview.png)](https://github.com/Delta-Vortex/marketplace-operations-intelligence)
+
 | | |
 |---|---|
 | Objective | Show where marketplace deliveries run late, how delays relate to reviews, and what operations should investigate first |
@@ -39,6 +57,8 @@ This portfolio is under development. New projects are added as they are complete
 ### BI-003: Financial Performance Intelligence
 
 **Repository:** [financial-performance-intelligence](https://github.com/Delta-Vortex/financial-performance-intelligence)
+
+[![Executive financial summary page](https://raw.githubusercontent.com/Delta-Vortex/financial-performance-intelligence/main/docs/images/01_executive_summary.png)](https://github.com/Delta-Vortex/financial-performance-intelligence)
 
 | | |
 |---|---|
@@ -54,6 +74,8 @@ This portfolio is under development. New projects are added as they are complete
 
 **Repository:** [subscription-retention-intelligence](https://github.com/Delta-Vortex/subscription-retention-intelligence)
 
+[![Executive overview page, synthetic data](https://raw.githubusercontent.com/Delta-Vortex/subscription-retention-intelligence/main/docs/images/01_executive_overview.png)](https://github.com/Delta-Vortex/subscription-retention-intelligence)
+
 | | |
 |---|---|
 | Objective | Show when subscribers leave, which segments churn most and where retention work should start |
@@ -68,6 +90,8 @@ This portfolio is under development. New projects are added as they are complete
 
 **Repository:** [digital-commerce-intelligence](https://github.com/Delta-Vortex/digital-commerce-intelligence)
 
+[![Executive overview page](https://raw.githubusercontent.com/Delta-Vortex/digital-commerce-intelligence/main/docs/images/01_executive_overview.png)](https://github.com/Delta-Vortex/digital-commerce-intelligence)
+
 | | |
 |---|---|
 | Objective | Show why website visitors do not become customers, which channels bring buyers and what to improve first |
@@ -78,13 +102,35 @@ This portfolio is under development. New projects are added as they are complete
 | Deliverables | Six-page Power BI report with an interactive scenario, GoogleSQL pipeline, ordered conversion funnel, 73 automated tests and documentation |
 | Tools | BigQuery, GoogleSQL, Power BI, DAX, Power Query, Python |
 
-## Planned areas
+## Tools and technologies
 
-| Area | Planned content |
+| Area | Tools |
 |---|---|
-| Business Intelligence | Metrics and dashboards that answer a defined business question |
-| Reporting Analytics | Reports with documented sources and definitions |
-| SQL and database analysis | Queries, data checks and analysis |
-| Power BI | Interactive reports and measures |
-| Data modelling | Relationships, fact and dimension tables |
-| Reporting automation | Scheduled data refresh and report delivery |
+| Reporting | Power BI, DAX, Power Query, Excel |
+| Databases and SQL | SQL Server (T-SQL), PostgreSQL, BigQuery (GoogleSQL), DuckDB |
+| Validation and automation | Python, automated tests |
+| Version control | Git, GitHub, Power BI projects saved as text files |
+
+## Competencies
+
+| Competency | Shown in |
+|---|---|
+| Interactive Power BI reports and DAX measures | All projects |
+| Data modelling with fact and dimension tables | All projects |
+| Reconciliation of reports against an independent calculation | All projects |
+| Data quality analysis and documented business rules | All projects |
+| SQL pipelines in a database or cloud data warehouse | Financial Performance, Subscription Retention, Digital Commerce |
+| Budget and variance analysis | Financial Performance |
+| Excel reporting with live formulas and PivotTables | Financial Performance |
+| Cohort, churn and retention analysis | Subscription Retention |
+| Conversion funnel and marketing attribution | Digital Commerce |
+| Statistical comparison of groups | Subscription Retention, Digital Commerce |
+| Interactive scenarios | Financial Performance, Subscription Retention, Digital Commerce |
+
+## Reporting method
+
+1. **Questions and definitions first.** Every report page answers a business question, and the business rules are written down.
+2. **Figures are checked twice.** The measures in the report are compared with a separate calculation in SQL or Python.
+3. **Data problems stay visible.** Missing or unreliable data is shown in the report and not hidden in the totals.
+4. **Associations are not presented as causes.** Scenarios are labelled as illustrations, not forecasts.
+5. **Limitations are reported.** Each project states what its figures can and cannot show.
