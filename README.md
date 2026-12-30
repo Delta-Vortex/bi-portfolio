@@ -64,6 +64,20 @@ This portfolio is under development. New projects are added as they are complete
 | Deliverables | Six-page Power BI report, SQL subscription histories, cohort analysis, retention curves, statistical comparison, 58 automated tests and documentation |
 | Tools | PostgreSQL, SQL, Power BI, DAX, Power Query, Python |
 
+### BI-005: Digital Commerce Intelligence
+
+**Repository:** [digital-commerce-intelligence](https://github.com/Delta-Vortex/digital-commerce-intelligence)
+
+| | |
+|---|---|
+| Objective | Show why website visitors do not become customers, which channels bring buyers and what to improve first |
+| Data | Google's obfuscated GA4 sample of the Google Merchandise Store, 4,295,584 events in BigQuery. Not verified commercial performance of Google |
+| Results | 9,184 of 9,184 Power BI figures match BigQuery, and 77,317 of 77,317 sessions reach the same funnel stage in an independent Python calculation |
+| Key finding | In the ordered funnel, 64.4% of sessions that reach the cart stage do not reach checkout, so this is the first stage to investigate |
+| Limitation | Tracking has gaps: 29% of sessions have an unknown channel, and most purchases in the last six days have no amount |
+| Deliverables | Six-page Power BI report with an interactive scenario, GoogleSQL pipeline, ordered conversion funnel, 73 automated tests and documentation |
+| Tools | BigQuery, GoogleSQL, Power BI, DAX, Power Query, Python |
+
 ## Planned areas
 
 | Area | Planned content |
